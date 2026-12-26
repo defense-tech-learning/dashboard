@@ -7,14 +7,20 @@
 
 Потрібно: Node.js 22+, Docker
 
-//команди звʼяляться після 2 кроку
-//адреси застосунків
+npm install
+npm start --workspace @dashboard/simulator
 
 ## Структура
 
 -apps/api - API
--apps/web - веб-застосунок
 -apps/simulator - симулятор телеметрії
+-docs - архітектура, ADR, глосарій
+
+## Перевірки
+
+npm run typecheck
+npm run lint
+npm run fmt:check
 
 ## Документація
 
