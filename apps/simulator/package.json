@@ -1,0 +1,18 @@
+{
+  "name": "@dashboard/simulator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Симулятор телеметрії",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "start": "node --env-file-if-exists=.env ./src/index.ts",
+    "dev": "node --watch --env-file-if-exists=.env ./src/index.ts"
+  },
+  "dependencies": {
+    "@dashboard/shared": "*"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
