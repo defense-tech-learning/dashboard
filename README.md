@@ -16,6 +16,15 @@ npm start --workspace @dashboard/simulator
 -apps/simulator - симулятор телеметрії
 -docs - архітектура, ADR, глосарій
 
+## База даних
+
+Потрібно: Docker. та заповнений .env
+
+    ./start-db.sh
+
+Скрипт піднімає базу, застосовує нові міграції і додає тестові дані.
+Почати з нуля: docker compose down -v, потім ./start-db.sh.
+
 ## Перевірки
 
 npm run typecheck
